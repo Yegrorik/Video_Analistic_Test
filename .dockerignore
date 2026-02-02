@@ -1,0 +1,72 @@
+# Git
+.git/
+.gitignore
+
+# Python
+.idea/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+.venv/
+venv/
+env/
+ENV/
+check.py
+
+# Тесты и покрытие
+tests/                   # Все тесты
+test_data/               # Тестовые данные
+.coverage                # Отчеты покрытия
+htmlcov/                 # HTML отчеты покрытия
+.pytest_cache/           # Кэш pytest
+.mypy_cache/             # Кэш mypy
+__pycache__/             # Байткод Python
+*.pyc                    # Скомпилированные файлы
+*.pyo
+*.pyd
+
+# Логи и временные файлы
+*.log
+logs/
+*.pid
+*.seed
+*.pid.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Операционные системы
+.DS_Store
+Thumbs.db
+
+# Docker
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Документация
+docs/_build/
+
+# Статические файлы и медиа
+staticfiles/
+media/
+
+# Базы данных
+*.db
+*.sqlite3
+
+# Архивы
+*.zip
+*.tar.gz
+*.rar
+
+Структура.txt
+инструкции по запускам.txt
+logs.log
+requirements-test.txt
